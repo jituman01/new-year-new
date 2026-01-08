@@ -1,0 +1,147 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.font-work-sans{
+  font-family: "work sans", sans-serif;
+  font-optical-sizing: auto;
+}
+#banner{
+  height: 808px;
+  background: url("../images/banner/banner1.png");
+  background-repeat: no repeat;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  text-align: right;
+  align-items: center;
+  justify-content: flex-end;
+}
+#banner .banner-content{
+  max-width: 1140px;
+ width:525px 228;
+  margin: 0 230px 0 845px;
+}
+#banner .banner-content h1{
+  font-size: 65px;
+  font-weight: bold;
+  color:#151414 ;
+  margin-bottom: 24px;
+}
+#banner .banner-content p{
+  max-width: 480px 0;
+  font-size: 16px;
+  line-height: 26px;
+  color: #444343;
+  margin-bottom: 32px;
+}
+.btn{
+  color: white;
+  background-color: #F15B22;
+  font-size: 20px;
+  border: none;
+  margin-left: auto;
+  padding: 21px 25px;
+  border-radius:5px ;
+ display: flex;
+ justify-content: flex-end;
+ cursor: pointer;
+}
+
+
+ #about{
+  padding-top: 131px ;
+ }
+ #about .about-container{
+  max-width: 1140px;
+  display: flex;
+  align-items: center;
+  gap: 87px;
+  justify-content: space-around;
+  margin: 0 auto;
+ }
+ .image-section img{
+  width: 100%;
+  background-repeat: no-repeat;
+  max-width: 569px;
+  padding:9px 47px 183px 71px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .text-section{
+  max-width: 416px 400px;
+margin-bottom: 84px;
+ }
+ .text-section h2{
+  max-width: 288px;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 24px;
+ }
+ .text-section p{
+  max-width: 416px;
+  font-size: 16px;
+  color:#444343 ;
+  line-height: 26px;
+  margin-bottom:16px ;
+ }
+ .list{
+  list-style: none;
+ }
+ .list li{
+  font-size: 13px ;
+  display: flex;
+  align-items: center;
+  color:#444343 ;
+  margin-bottom: 8px;
+ }
+
+ .list li::before{
+  content: ' ✓';
+  color: #16D887;
+  margin-right: 10px;
+ }
+
+ #plan{
+  padding-top: 130px;
+ }
+ #plan .plan-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  text-align: center;
+ }
+ #plan .plan-container .plan-box{
+  display: flex;
+  justify-content: space-between;    
+  gap: 86px;
+ 
+ }
+ .plan-box .plan-card{
+  max-width:218px ;
+ }
+.plan-card img{
+  max-width: 93px;
+  margin-bottom: 24px;
+ }
+.plan-heading h2{
+  font-size: 40px;
+  font-weight: bold;
+  color: #151414;
+  margin-bottom: 50px;
+ }
+ .plan-card h3{
+  font-size: 30px;
+  font-weight: bold;
+  color: #151414;
+  margin-bottom: 16px;
+ }
+ .plan-card p{
+  font-size: 25px;
+  font-weight: 400 ;
+  color: #737272;
+  margin-bottom: 135px;
+ }
